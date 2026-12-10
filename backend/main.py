@@ -1,3 +1,4 @@
+from adherence import calculate_adherence
 from datetime import date,timedelta
 from typing import Optional
 
